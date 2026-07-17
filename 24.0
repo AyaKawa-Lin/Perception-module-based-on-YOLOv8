@@ -1,0 +1,10 @@
+Requirement already satisfied: packaging in D:\ProgramData\anaconda3\envs\yolo_cone\Lib\site-packages (23.2)
+Collecting packaging
+  Downloading packaging-26.2-py3-none-any.whl.metadata (3.5 kB)
+Downloading packaging-26.2-py3-none-any.whl (100 kB)
+Installing collected packages: packaging
+  Attempting uninstall: packaging
+    Found existing installation: packaging 23.2
+    Uninstalling packaging-23.2:
+      Successfully uninstalled packaging-23.2
+Successfully installed packaging-26.2
